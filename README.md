@@ -6,7 +6,7 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 
 **Browse it as a searchable website: [deepshah0308.github.io/awesome-intunetools](https://deepshah0308.github.io/awesome-intunetools/)**
 
-129 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
+131 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
 
 ## Contents
 
@@ -14,8 +14,8 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 - [Contributing](#contributing)
 - [Sponsorship](#sponsorship)
 - [Device Management](#device-management) (12)
-- [Troubleshooting & Debugging](#troubleshooting-debugging) (16)
-- [App Packaging & Deployment](#app-packaging-deployment) (21)
+- [Troubleshooting & Debugging](#troubleshooting-debugging) (17)
+- [App Packaging & Deployment](#app-packaging-deployment) (22)
 - [Autopilot & Provisioning](#autopilot-provisioning) (7)
 - [Baselines & Configuration as Code](#baselines-configuration-as-code) (6)
 - [macOS & Apple](#macos-apple) (15)
@@ -107,6 +107,7 @@ Log readers, diagnostics collectors, and device-level investigation tools.
 
 - **[System Information and Self-service Tool — Jannik Reinhard](https://jannikreinhard.com/2023/01/01/system-information-and-self-service-tool/)** — End-user facing self-service app showing device info and basic troubleshooting actions.
 - **[Intune Debug Toolkit — MSEndpointMgr](https://github.com/MSEndpointMgr/IntuneDebugToolkit)** — Toolbox for troubleshooting Intune-managed clients with Win32 re-deploy, Autopilot and ESP inspection, a SyncML viewer, and event log helpers.
+- **[Endpoint Toolbelt — SoulBit](https://github.com/soulbit-nl/endpoint-toolbelt)** — Deploys as a Win32 app so standard users can run fixed repairs — retry apps, reset the Intune Management Extension, fix Windows Update — without admin rights.
 - **[Intune Device Details UI — Petri Paavola](https://github.com/petripaavola/IntuneDeviceDetailsGUI)** — GUI providing a Resultant Set of Policy style view of Intune device and user details, app and configuration deployments.
 - **[Get-IntuneManagementExtensionDiagnostics — Petri Paavola](https://github.com/petripaavola/Get-IntuneManagementExtensionDiagnostics)** — Parses Intune Management Extension logs into an HTML timeline, with a log viewer UI for detailed IME troubleshooting.
 - **[Intune Device Troubleshooter — Jannik Reinhard](https://github.com/JayRHa/IntuneDeviceTroubleshooter)** — PowerShell desktop UI for device-level troubleshooting combining device data, compliance, app states, and remediation actions.
@@ -147,6 +148,7 @@ Win32 packaging, Winget pipelines, and app delivery automation.
 - **[IntuneAppAssigner — Nick Benton](https://github.com/ennnbeee/IntuneAppAssigner)** — Bulk updates or replaces assignments across many Intune applications at once.
 - **[Secure App Factory — Wasaf Abbasi](https://github.com/Abbasi26/secure-app-factory)** — Packages Win32 apps for Intune only when the vendor installer matches its pinned SHA-256 and Authenticode signer.
 - **[AppUpdateKit — Fonfey](https://github.com/Fonfey/AppUpdateKit)** — Intune has no "Later" button for Win32 app updates and users see nothing while an installer runs as SYSTEM. AppUpdateKit adds a consent popup with postpone, a countdown, progress and result notifications and a restart prompt, and its GUI Builder writes the install, uninstall, detection and requirement scripts, so every app is packaged the same way.
+- **[StateFile Intune App Packager — StateFile](https://intunewin.statefile.com.au/)** — Builds .intunewin packages from an EXE, MSI or PowerShell script in the browser, with no Win32 Content Prep Tool to install.
 
 ## Autopilot & Provisioning
 

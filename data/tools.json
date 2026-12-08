@@ -173,6 +173,14 @@
       "desc": "Toolbox for troubleshooting Intune-managed clients with Win32 re-deploy, Autopilot and ESP inspection, a SyncML viewer, and event log helpers."
     },
     {
+      "name": "Endpoint Toolbelt",
+      "author": "SoulBit",
+      "url": "https://github.com/soulbit-nl/endpoint-toolbelt",
+      "category": "troubleshooting",
+      "kind": "repo",
+      "desc": "Deploys as a Win32 app so standard users can run fixed repairs — retry apps, reset the Intune Management Extension, fix Windows Update — without admin rights."
+    },
+    {
       "name": "Intune Device Details UI",
       "author": "Petri Paavola",
       "url": "https://github.com/petripaavola/IntuneDeviceDetailsGUI",
@@ -1107,6 +1115,14 @@
       "category": "packaging",
       "kind": "repo",
       "desc": "Intune has no \"Later\" button for Win32 app updates and users see nothing while an installer runs as SYSTEM. AppUpdateKit adds a consent popup with postpone, a countdown, progress and result notifications and a restart prompt, and its GUI Builder writes the install, uninstall, detection and requirement scripts, so every app is packaged the same way."
+    },
+    {
+      "name": "StateFile Intune App Packager",
+      "author": "StateFile",
+      "url": "https://intunewin.statefile.com.au/",
+      "category": "packaging",
+      "kind": "web",
+      "desc": "Builds .intunewin packages from an EXE, MSI or PowerShell script in the browser, with no Win32 Content Prep Tool to install."
     }
   ]
 }

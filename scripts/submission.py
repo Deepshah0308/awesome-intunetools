@@ -41,6 +41,15 @@ DEAD_PAGE_MARKERS = [
     "default web site page", "welcome to nginx",
 ]
 
+# Markers that a thin page is a client-rendered app, not a placeholder. Without
+# this the check cannot tell an empty shell from a tool that draws itself in the
+# browser, and it blocked a working hosted tool (issue #7).
+JS_APP_MARKERS = [
+    '<div id="root"', '<div id="app"', '<div id="__next"', "__next_data__",
+    "data-reactroot", '<script type="module"', "/_next/static/",
+    "/assets/index-", "window.__nuxt__", "ng-version",
+]
+
 # Signals that a submission is a commercial product rather than a community tool.
 COMMERCIAL_MARKERS = [
     "start your free trial", "request a demo", "book a demo",
@@ -238,9 +247,20 @@ def check_live_page(url, rep):
             return
 
     if len(text) < 250:
-        rep.fail(f"The page has almost no readable content ({len(text)} characters). "
-                 "That usually means a placeholder, or a page that needs JavaScript to render.")
-        return
+        shell = [m for m in JS_APP_MARKERS if m in body.lower()]
+        if shell:
+            # Blocking here would reject every single-page hosted tool, so this
+            # asks for a human instead of deciding on evidence it does not have.
+            rep.warn(f"Only {len(text)} characters of readable text, but the page ships a "
+                     f"JavaScript app (matched \u201c{shell[0]}\u201d), so its content is "
+                     "probably drawn in the browser. Open it by hand to confirm.")
+            rep.note(f"Served title: \u201c{title[:90]}\u201d." if title
+                     else "The served HTML carries no page title.")
+            return
+        else:
+            rep.fail(f"The page has almost no readable content ({len(text)} characters) "
+                     "and no sign of a JavaScript app. That usually means a placeholder.")
+            return
 
     hits = [m for m in COMMERCIAL_MARKERS if m in low]
     if hits:
