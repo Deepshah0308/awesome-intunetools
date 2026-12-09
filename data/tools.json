@@ -1123,6 +1123,14 @@
       "category": "packaging",
       "kind": "web",
       "desc": "Builds .intunewin packages from an EXE, MSI or PowerShell script in the browser, with no Win32 Content Prep Tool to install."
+    },
+    {
+      "name": "ZeroLog Policy Converter",
+      "author": "ZerologCH",
+      "url": "https://github.com/ZerologCH/policy-converter",
+      "category": "baselines",
+      "kind": "repo",
+      "desc": "Local-first Rust/WebAssembly tool and offline CLI that converts Windows Active Directory GPO exports into Microsoft Intune Settings Catalog JSON and PowerShell DSC with RSoP precedence auditing and zero server uploads."
     }
   ]
 }
