@@ -1123,6 +1123,14 @@
       "category": "packaging",
       "kind": "web",
       "desc": "Builds .intunewin packages from an EXE, MSI or PowerShell script in the browser, with no Win32 Content Prep Tool to install."
+    },
+    {
+      "name": "Test-NtlmV1WifiImpact",
+      "author": "Donrulezz",
+      "url": "https://github.com/Donrulezz/Test-NtlmV1WifiImpact",
+      "category": "remediation",
+      "kind": "repo",
+      "desc": "Read-only detection script for Remediations that flags PCs whose PEAP-MSCHAPv2 Wi-Fi or wired 802.1X profiles lose Windows single sign-on after the October 2026 NTLMv1 change (KB5127648)."
     }
   ]
 }
