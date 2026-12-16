@@ -6,7 +6,7 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 
 **Browse it as a searchable website: [deepshah0308.github.io/awesome-intunetools](https://deepshah0308.github.io/awesome-intunetools/)**
 
-132 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
+134 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
 
 ## Contents
 
@@ -16,8 +16,8 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 - [Device Management](#device-management) (12)
 - [Troubleshooting & Debugging](#troubleshooting-debugging) (17)
 - [App Packaging & Deployment](#app-packaging-deployment) (22)
-- [Autopilot & Provisioning](#autopilot-provisioning) (7)
-- [Baselines & Configuration as Code](#baselines-configuration-as-code) (6)
+- [Autopilot & Provisioning](#autopilot-provisioning) (8)
+- [Baselines & Configuration as Code](#baselines-configuration-as-code) (7)
 - [macOS & Apple](#macos-apple) (15)
 - [Android & Cross-platform](#android-cross-platform) (3)
 - [Graph API & PowerShell](#graph-api-powershell) (7)
@@ -161,6 +161,7 @@ Hardware hashes, enrollment, imaging media, and provisioning workflows.
 - **[Get-WindowsAutopilotImportCommunity — markorr321](https://github.com/markorr321/Get-WindowsAutopilotImportCommunity)** — Registers devices with Autopilot from a real GUI instead of a console, supporting hardware hash collection and Group Tag selection.
 - **[Autopilot Cleanup — markorr321](https://github.com/markorr321/Autopilot-Cleanup)** — Interactive tool for bulk device cleanup across Autopilot, Intune, and Entra ID in a single pass.
 - **[IntuneMigrationV2 — stevecapacity](https://github.com/stevecapacity/IntuneMigrationV2)** — Tenant-to-tenant device migration supporting in-place migration as well as hardware hash re-import.
+- **[Autopilot Monitor — Oliver Kieselbach](https://github.com/okieselbach/AutopilotMonitor)** — Watches Autopilot and Intune enrollment as it happens: live session timelines, fleet health, diagnostics, and an MCP server for AI-assisted troubleshooting.
 
 ## Baselines & Configuration as Code
 
@@ -172,6 +173,7 @@ Ready-to-import baselines and declarative tenant configuration.
 - **[IntuneBaselines — Wolkenman](https://github.com/IntuneAdmin/IntuneBaselines)** — Intune baseline profiles in JSON format for standing up a modern workplace configuration.
 - **[IntuneLinuxBaseline — glueckkanja](https://github.com/glueckkanja/IntuneLinuxBaseline)** — Baseline configuration for managing Linux endpoints through Intune.
 - **[Intune Preflight — kevinmalinoski](https://github.com/kevinmalinoski/intune-preflight)** — Simulates an Intune endpoint and previews the merged policy baseline a device would actually receive, read-only.
+- **[ZeroLog Policy Converter — ZeroLog](https://github.com/ZerologCH/policy-converter)** — Converts Active Directory GPO exports into Intune Settings Catalog JSON and PowerShell DSC, in the browser or from an offline CLI, with RSoP precedence auditing.
 
 ## macOS & Apple
 

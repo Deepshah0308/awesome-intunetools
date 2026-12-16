@@ -485,6 +485,14 @@
       "desc": "Tenant-to-tenant device migration supporting in-place migration as well as hardware hash re-import."
     },
     {
+      "name": "Autopilot Monitor",
+      "author": "Oliver Kieselbach",
+      "url": "https://github.com/okieselbach/AutopilotMonitor",
+      "category": "autopilot",
+      "kind": "repo",
+      "desc": "Watches Autopilot and Intune enrollment as it happens: live session timelines, fleet health, diagnostics, and an MCP server for AI-assisted troubleshooting."
+    },
+    {
       "name": "OpenIntuneBaseline",
       "author": "SkipToTheEndpoint",
       "url": "https://github.com/SkipToTheEndpoint/OpenIntuneBaseline",
@@ -531,6 +539,14 @@
       "category": "baselines",
       "kind": "repo",
       "desc": "Simulates an Intune endpoint and previews the merged policy baseline a device would actually receive, read-only."
+    },
+    {
+      "name": "ZeroLog Policy Converter",
+      "author": "ZeroLog",
+      "url": "https://github.com/ZerologCH/policy-converter",
+      "category": "baselines",
+      "kind": "repo",
+      "desc": "Converts Active Directory GPO exports into Intune Settings Catalog JSON and PowerShell DSC, in the browser or from an offline CLI, with RSoP precedence auditing."
     },
     {
       "name": "Shell Intune Samples",
