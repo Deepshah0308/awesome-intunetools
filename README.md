@@ -6,7 +6,7 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 
 **Browse it as a searchable website: [deepshah0308.github.io/awesome-intunetools](https://deepshah0308.github.io/awesome-intunetools/)**
 
-131 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
+132 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
 
 ## Contents
 
@@ -22,7 +22,7 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 - [Android & Cross-platform](#android-cross-platform) (3)
 - [Graph API & PowerShell](#graph-api-powershell) (7)
 - [Reporting & Analytics](#reporting-analytics) (9)
-- [Remediations & Scripts](#remediations-scripts) (9)
+- [Remediations & Scripts](#remediations-scripts) (10)
 - [Backup, Restore & Documentation](#backup-restore-documentation) (4)
 - [Security & Hardening](#security-hardening) (5)
 - [Automation & Assignments](#automation-assignments) (8)
@@ -240,6 +240,7 @@ Detection and remediation script libraries plus authoring tools.
 - **[Endpoint Manager Scripts — Richard Hicks](https://github.com/richardhicks/endpointmanager)** — Proactive remediation scripts with a focus on networking, VPN, and Always On VPN scenarios.
 - **[Proactive Remediation for Business — Florian Salzmann](https://scloud.work/proactive-remediation-for-business/)** — Opinionated framework and worked examples for running proactive remediations in production.
 - **[Windows App Health Check Log Reader — Niall Brady & Paul Winstanley](https://www.niallbrady.com/2025/10/04/using-remediation-scripts-in-intune-to-grab-windows-365-health-check-logs/)** — Remediation that copies Windows app health check logs into IME logs for easier remote diagnostics.
+- **[Test-NtlmV1WifiImpact — Donrulezz](https://github.com/Donrulezz/Test-NtlmV1WifiImpact)** — Read-only detection script for Remediations that flags PCs whose PEAP-MSCHAPv2 Wi-Fi or wired 802.1X profiles lose Windows single sign-on after the October 2026 NTLMv1 change (KB5127648).
 
 ## Backup, Restore & Documentation
 
