@@ -6,7 +6,7 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 
 **Browse it as a searchable website: [deepshah0308.github.io/awesome-intunetools](https://deepshah0308.github.io/awesome-intunetools/)**
 
-135 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
+134 tools across 14 categories, link-checked weekly. [Submit a tool](https://deepshah0308.github.io/awesome-intunetools/submit.html) · [Sponsor the project](https://deepshah0308.github.io/awesome-intunetools/sponsor.html)
 
 ## Contents
 
@@ -15,7 +15,7 @@ A curated directory of community tools, scripts and utilities for Microsoft Intu
 - [Sponsorship](#sponsorship)
 - [Device Management](#device-management) (12)
 - [Troubleshooting & Debugging](#troubleshooting-debugging) (17)
-- [App Packaging & Deployment](#app-packaging-deployment) (23)
+- [App Packaging & Deployment](#app-packaging-deployment) (22)
 - [Autopilot & Provisioning](#autopilot-provisioning) (8)
 - [Baselines & Configuration as Code](#baselines-configuration-as-code) (7)
 - [macOS & Apple](#macos-apple) (15)
@@ -149,7 +149,6 @@ Win32 packaging, Winget pipelines, and app delivery automation.
 - **[Secure App Factory — Wasaf Abbasi](https://github.com/Abbasi26/secure-app-factory)** — Packages Win32 apps for Intune only when the vendor installer matches its pinned SHA-256 and Authenticode signer.
 - **[AppUpdateKit — Fonfey](https://github.com/Fonfey/AppUpdateKit)** — Intune has no "Later" button for Win32 app updates and users see nothing while an installer runs as SYSTEM. AppUpdateKit adds a consent popup with postpone, a countdown, progress and result notifications and a restart prompt, and its GUI Builder writes the install, uninstall, detection and requirement scripts, so every app is packaged the same way.
 - **[StateFile Intune App Packager — StateFile](https://intunewin.statefile.com.au/)** — Builds .intunewin packages from an EXE, MSI or PowerShell script in the browser, with no Win32 Content Prep Tool to install.
-- **[Testing a Win32 package in Windows Sandbox — Bryce Sanders](https://norahpacker.com/articles/win32-sandbox-package-testing)** — Proves a package before upload with a .wsb and a runner: detection false on a clean machine, install exits 0/1707/3010/1641, detection true, uninstall reverses it.
 
 ## Autopilot & Provisioning
 

@@ -93,11 +93,11 @@ body:
         - label: The link works and points at the canonical project page.
           required: true
         - label: >-
-            This is free to use, or free to read for a guide. Paid products,
-            trials and free tiers limited by fleet size are out of scope. A
-            guide hosted on a vendor's own site is in scope only if it is free
-            to read without a signup and complete enough to follow without
-            that vendor's product.
+            This is a free or community/open-source project. Paid products,
+            trials and free tiers limited by fleet size are out of scope, and
+            so is content hosted on a commercial product's own site, including
+            a guide that is free to read. Guides are welcome on personal and
+            community blogs.
           required: true
         - label: It is not already in the list.
           required: true
