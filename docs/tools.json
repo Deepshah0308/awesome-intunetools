@@ -1141,6 +1141,14 @@
       "desc": "Builds .intunewin packages from an EXE, MSI or PowerShell script in the browser, with no Win32 Content Prep Tool to install."
     },
     {
+      "name": "Testing a Win32 package in Windows Sandbox",
+      "author": "Bryce Sanders",
+      "url": "https://norahpacker.com/articles/win32-sandbox-package-testing",
+      "category": "packaging",
+      "kind": "guide",
+      "desc": "Proves a package before upload with a .wsb and a runner: detection false on a clean machine, install exits 0/1707/3010/1641, detection true, uninstall reverses it."
+    },
+    {
       "name": "Test-NtlmV1WifiImpact",
       "author": "Donrulezz",
       "url": "https://github.com/Donrulezz/Test-NtlmV1WifiImpact",

@@ -41,6 +41,8 @@ def main():
                    + "\n<sub>Automated triage. These checks confirm the link is real and the "
                      "metadata is valid; they do not judge whether the tool is a good fit.</sub>")
 
+    # Marker so a re-run updates its own comment instead of posting another.
+    comment = "<!-- triage-report -->\n" + comment
     (ROOT / "triage-comment.md").write_text(comment, encoding="utf-8")
     (ROOT / "triage-verdict.txt").write_text(verdict, encoding="utf-8")
     print(f"verdict={verdict}")

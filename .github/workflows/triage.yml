@@ -29,11 +29,24 @@ jobs:
           python triage.py
           echo "verdict=$(cat ../triage-verdict.txt)" >> "$GITHUB_OUTPUT"
 
+      # Edit the report in place. The checks re-run on every edit, and a
+      # submitter who fixes two things should not end up with three identical
+      # bot comments under their issue.
       - name: Post the report
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh issue comment "${{ github.event.issue.number }}" --body-file triage-comment.md
+          NUM: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
         working-directory: ${{ github.workspace }}
+        run: |
+          id=$(gh api "repos/$REPO/issues/$NUM/comments" --paginate \
+                 --jq 'map(select(.body | contains("<!-- triage-report -->"))) | .[0].id // empty')
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$REPO/issues/comments/$id" -F body=@triage-comment.md >/dev/null
+            echo "updated comment $id"
+          else
+            gh issue comment "$NUM" --body-file triage-comment.md
+          fi
 
       - name: Ensure labels exist
         env:
