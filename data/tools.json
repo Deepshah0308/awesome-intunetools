@@ -1141,6 +1141,14 @@
       "desc": "Builds .intunewin packages from an EXE, MSI or PowerShell script in the browser, with no Win32 Content Prep Tool to install."
     },
     {
+      "name": "Packman",
+      "author": "rsx7dev",
+      "url": "https://github.com/rsx7dev/Packman",
+      "category": "packaging",
+      "kind": "repo",
+      "desc": "Wraps MSI or EXE installers in PSADT v4, tests them as SYSTEM in Windows Sandbox with the live log, and publishes to Intune with detection, assignments and supersedence."
+    },
+    {
       "name": "Test-NtlmV1WifiImpact",
       "author": "Donrulezz",
       "url": "https://github.com/Donrulezz/Test-NtlmV1WifiImpact",
